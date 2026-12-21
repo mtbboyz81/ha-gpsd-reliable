@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "GPSD Reliable",
+        "description": "Connect to an existing local GPSD server with one GPS receiver.",
+        "data": {
+          "name": "Receiver name",
+          "host": "GPSD host",
+          "port": "GPSD port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not obtain a GPSD version response. Check the server and port.",
+      "invalid_input": "Enter a receiver name and host."
+    },
+    "abort": {
+      "already_configured": "This GPSD endpoint is already configured."
+    }
+  }
+}

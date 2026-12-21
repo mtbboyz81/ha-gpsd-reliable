@@ -1,0 +1,14 @@
+{
+  "domain": "gpsd_reliable",
+  "name": "GPSD Reliable",
+  "codeowners": [
+    "@mtbboyz81"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/mtbboyz81/ha-gpsd-reliable",
+  "issue_tracker": "https://github.com/mtbboyz81/ha-gpsd-reliable/issues",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "0.1.0",
+  "integration_type": "service"
+}
